@@ -58,7 +58,7 @@ if (diff <= 0) return '期限切れ';
 const sec = Math.floor(diff / 1000);
 if (sec < 60) return 残り ${sec}秒;
 const min = Math.floor(sec / 60);
-if (min < 60) return 残り ${min}分;
+if (min < 60) return `残り ${min}分`;
 const hours = Math.floor(min / 60);
 if (hours < 24) return 残り ${hours}時間;
 const days = Math.floor(hours / 24);
