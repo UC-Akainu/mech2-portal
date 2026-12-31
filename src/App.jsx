@@ -448,7 +448,7 @@ syncToFirestore({
 ...portalData,
 events: {
 ...portalData.events,
-[selectedMonth]: [...(portalData.events\[selectedMonth] || ), newEv]
+[selectedMonth]: [...(portalData.events[selectedMonth] || []), newEv]
 }
 });
 setNewEventDate('');
