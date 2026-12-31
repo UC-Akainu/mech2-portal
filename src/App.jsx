@@ -42,7 +42,7 @@ d.setDate(d.getDate() + daysFromNow);
 const y = d.getFullYear();
 const m = String(d.getMonth() + 1).padStart(2, '0');
 const day = String(d.getDate()).padStart(2, '0');
-return ${y}-${m}-${day};
+return `${y}-${m}-${day}`;
 };const getTodayStr = () => getFutureDateStr(0);const getDaysRemaining = (targetDateStr) => {
 if (!targetDateStr) return 0;
 const today = new Date();
