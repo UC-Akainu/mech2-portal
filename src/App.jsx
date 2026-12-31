@@ -569,7 +569,7 @@ durationMs <= 0 ? 'info' : 'success'
 e.preventDefault();
 if (!newUserNum.trim() || !newUserName.trim() || !newUserEmail.trim()) return;
 if (portalData.users.length >= MAX_WHITELIST_USERS) {
-showToast(登録上限（最大${MAX_WHITELIST_USERS}人）に達しています, 'info');
+showToast(`登録上限 (最大${MAX_WHITELIST_USERS}人) に達しています`, 'info');
 return;
 }const emailLower = newUserEmail.trim().toLowerCase();
 let role = 'student';
