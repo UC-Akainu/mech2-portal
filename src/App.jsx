@@ -454,7 +454,7 @@ events: {
 setNewEventDate('');
 setNewEventTitle('');
 setNewEventDesc('');
-showToast(${selectedMonth}月の行事予定を追加しました！);
+showToast(`${selectedMonth}月の行事予定を追加しました！`);
 };const handleDeleteEvent = (evId) => {
 syncToFirestore({
 ...portalData,
