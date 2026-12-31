@@ -657,9 +657,16 @@ secondaryBtn: 'bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slat
 input: 'bg-white border border-slate-300 text-slate-900 focus:border-blue-600 focus:outline-none',
 blueprintBg: {}
 };const unresolvedAbsenceCount = portalData.absences.filter(a => !a.resolved).length;if (authLoading) {
-return (認証状態を確認中...);
+return (<div>認証状態を確認中...</div>); または return ('認証状態を確認中...');
 }if (!authUser) {
-return (2M2年機械科 クラスポータル登録済みのGoogleアカウント（最大50名まで）でログインしてください。{authError && ({authError})}Googleアカウントでログイン);
+return (
+  <div>
+    <p>2M2年機械科 クラスポータル登録済みのGoogleアカウント（最大50名まで）でログインしてください。</p>
+    {authError && (
+      <div>{authError}</div>
+    )}
+  </div>
+);
 }if (!isAllowedUser) {
 return (アクセス権限がありませんログイン中のアカウント（{authUser.email}）はホワイトリストに登録されていません。クラス管理者にお問い合わせください。別のアカウントでログインし直す);
 }return ()}  <div className={`${darkMode ? 'bg-[#040b16] border-b border-cyan-900' : 'bg-slate-900 text-white'} px-3 py-2 text-xs`}>
