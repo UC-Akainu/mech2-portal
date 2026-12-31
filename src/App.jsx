@@ -657,7 +657,7 @@ secondaryBtn: 'bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slat
 input: 'bg-white border border-slate-300 text-slate-900 focus:border-blue-600 focus:outline-none',
 blueprintBg: {}
 };const unresolvedAbsenceCount = portalData.absences.filter(a => !a.resolved).length;if (authLoading) {
-return (<div>認証状態を確認中...</div>); または return ('認証状態を確認中...');
+return (<div>認証状態を確認中...</div>);
 }if (!authUser) {
 return (
   <div>
