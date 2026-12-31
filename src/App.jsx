@@ -460,7 +460,7 @@ syncToFirestore({
 ...portalData,
 events: {
 ...portalData.events,
-[selectedMonth]: (portalData.events[selectedMonth] || ).filter(ev => ev.id !== evId)
+[selectedMonth]: (portalData.events[selectedMonth] || []).filter(ev => ev.id !== evId)
 }
 });
 showToast('行事予定を削除しました', 'info');
