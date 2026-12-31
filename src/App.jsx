@@ -673,7 +673,7 @@ return (
       <p>アクセス権限がありません。ログイン中のアカウント（{authUser.email}）はホワイトリストに登録されていません。クラス管理者にお問い合わせください。別のアカウントでログインし直す</p>
     </div>
   );
-}return ()}  <div className={`${darkMode ? 'bg-[#040b16] border-b border-cyan-900' : 'bg-slate-900 text-white'} px-3 py-2 text-xs`}>
+}return (  <div className={`${darkMode ? 'bg-[#040b16] border-b border-cyan-900' : 'bg-slate-900 text-white'} px-3 py-2 text-xs`}>
     <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div className="flex items-center gap-2">
         <span className="px-2 py-0.5 rounded bg-cyan-500/20 border border-cyan-400/40 text-cyan-300 font-bold tracking-wider">
