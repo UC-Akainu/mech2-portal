@@ -114,9 +114,11 @@ tue: '火曜',
 wed: '水曜',
 thu: '木曜',
 fri: '金曜'
-};const MONTHS_ORDER = $$4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3$$;export default function App() {
-const $$authUser, setAuthUser$$ = useState(null);
-const $$authLoading, setAuthLoading$$ = useState(true);
+};
+const MONTHS_ORDER = [4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3];
+export default function App() {
+const [authUser, setAuthUser] = useState(null);
+const [authLoading, setAuthLoading] = useState(true);
 const $$isAllowedUser, setIsAllowedUser$$ = useState(false);
 const $$authError, setAuthError$$ = useState('');const $$darkMode, setDarkMode$$ = useState(false);
 const $$portalData, setPortalData$$ = useState(INITIAL_DATA);
