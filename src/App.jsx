@@ -60,9 +60,9 @@ if (sec < 60) return `残り ${sec}秒`;
 const min = Math.floor(sec / 60);
 if (min < 60) return `残り ${min}分`;
 const hours = Math.floor(min / 60);
-if (hours < 24) return 残り ${hours}時間;
+if (hours < 24) return `残り ${hours}時間`;
 const days = Math.floor(hours / 24);
-return 残り ${days}日;
+return `残り ${days}日`;
 };// ============================================================================
 // 初期データ（クリーンな初期状態）
 // ============================================================================
