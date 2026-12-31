@@ -426,7 +426,7 @@ if (!newChangeText.trim()) return;
 const newItem = {
 id: 'sc_' + Date.now(),
 content: newChangeText.trim(),
-updatedAt: ${getTodayStr()} (${currentUser.name})
+updatedAt: ${getTodayStr()} (${currentUser.name})``
 };
 syncToFirestore({
 ...portalData,
