@@ -520,7 +520,7 @@ showToast('日直タスク項目を削除しました', 'info');
 e.preventDefault();
 if (!absNum.trim() || !absName.trim()) return;
 const now = new Date();
-const timeStr = ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')};
+const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
 const newAbs = {
 id: 'ab_' + Date.now(),
 date: absDate,
