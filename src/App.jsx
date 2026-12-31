@@ -104,7 +104,7 @@ tasks: [
 { id: 'dt4', label: '帰りのHR後の窓施錠・エアコン/照明OFF確認' }
 ]
 },
-absences: ,
+absences: [],
 users: [
 { id: 'u1', num: '01', name: 'メイン管理者', email: MAIN_ADMIN_EMAIL, role: 'main_admin', expiresAt: null }
 ]
