@@ -528,7 +528,7 @@ num: absNum.trim(),
 name: absName.trim(),
 type: absType,
 reason: absReason.trim() || '（理由記載なし）',
-submittedAt: ${getTodayStr()} ${timeStr},
+submittedAt: `${getTodayStr()} ${timeStr}`,
 resolved: false
 };
 syncToFirestore({
