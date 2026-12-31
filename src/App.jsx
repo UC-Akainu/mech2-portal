@@ -119,60 +119,60 @@ const MONTHS_ORDER = [4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3];
 export default function App() {
 const [authUser, setAuthUser] = useState(null);
 const [authLoading, setAuthLoading] = useState(true);
-const $$isAllowedUser, setIsAllowedUser$$ = useState(false);
-const $$authError, setAuthError$$ = useState('');const $$darkMode, setDarkMode$$ = useState(false);
-const $$portalData, setPortalData$$ = useState(INITIAL_DATA);
-const $$currentUserId, setCurrentUserId$$ = useState('u1');
-const $$nowTick, setNowTick$$ = useState(Date.now());
-const $$activeTab, setActiveTab$$ = useState('home');
-const $$toast, setToast$$ = useState(null);const $$checkedAssignments, setCheckedAssignments$$ = useState(() => {
+const [isAllowedUser, setIsAllowedUser] = useState(false);
+const [authError, setAuthError] = useState('');const [darkMode, setDarkMode] = useState(false);
+const [portalData, setPortalData$] = useState(INITIAL_DATA);
+const [currentUserId, setCurrentUserId] = useState('u1');
+const [nowTick, setNowTick] = useState(Date.now());
+const [activeTab, setActiveTab] = useState('home');
+const [toast, setToast] = useState(null);const [checkedAssignments, setCheckedAssignments] = useState(() => {
 try {
 return JSON.parse(localStorage.getItem('mech2_checked_assignments') || '{}');
 } catch {
 return {};
 }
-});const $$checkedDutyTasks, setCheckedDutyTasks$$ = useState(() => {
+});const [checkedDutyTasks, setCheckedDutyTasks] = useState(() => {
 try {
 return JSON.parse(localStorage.getItem('mech2_checked_duty') || '{}');
 } catch {
 return {};
 }
-});const $$editingGoal, setEditingGoal$$ = useState(false);
-const $$goalDraft, setGoalDraft$$ = useState('');const $$showAnnForm, setShowAnnForm$$ = useState(false);
-const $$annTag, setAnnTag$$ = useState('連絡');
-const $$annTitle, setAnnTitle$$ = useState('');
-const $$annBody, setAnnBody$$ = useState('');
-const $$isClassiPasteMode, setIsClassiPasteMode$$ = useState(false);const $$showAssignForm, setShowAssignForm$$ = useState(false);
-const $$assignSubject, setAssignSubject$$ = useState('機械工作');
-const $$assignTitle, setAssignTitle$$ = useState('');
-const $$assignDeadline, setAssignDeadline$$ = useState(getFutureDateStr(5));
-const $$assignUrl, setAssignUrl$$ = useState('');
-const $$assignUrlLabel, setAssignUrlLabel$$ = useState('資料・課題リンクを開く');const $$showExamForm, setShowExamForm$$ = useState(false);
-const $$examName, setExamName$$ = useState('');
-const $$examDate, setExamDate$$ = useState(getFutureDateStr(30));
-const $$examNote, setExamNote$$ = useState('');const $$editingTimetable, setEditingTimetable$$ = useState(false);
-const $$draftTimetable, setDraftTimetable$$ = useState(INITIAL_DATA.timetable);
-const $$draftDayItems, setDraftDayItems$$ = useState(INITIAL_DATA.dayItems);
-const $$newChangeText, setNewChangeText$$ = useState('');const $$selectedMonth, setSelectedMonth$$ = useState(() => new Date().getMonth() + 1);
-const $$newEventDate, setNewEventDate$$ = useState('');
-const $$newEventCategory, setNewEventCategory$$ = useState('学校行事');
-const $$newEventTitle, setNewEventTitle$$ = useState('');
-const $$newEventDesc, setNewEventDesc$$ = useState('');const $$newCleanGroupName, setNewCleanGroupName$$ = useState('');
-const $$newCleanArea, setNewCleanArea$$ = useState('');
-const $$newDutyTaskLabel, setNewDutyTaskLabel$$ = useState('');const $$absDate, setAbsDate$$ = useState(getTodayStr());
-const $$absNum, setAbsNum$$ = useState('');
-const $$absName, setAbsName$$ = useState('');
-const $$absType, setAbsType$$ = useState('欠席');
-const $$absReason, setAbsReason$$ = useState('');const $$newUserNum, setNewUserNum$$ = useState('');
-const $$newUserName, setNewUserName$$ = useState('');
-const $$newUserEmail, setNewUserEmail$$ = useState('');
-const $$newUserGrantDuration, setNewUserGrantDuration$$ = useState('none');const showToast = (message, type = 'success') => {
+});const [editingGoal, setEditingGoal] = useState(false);
+const [goalDraft, setGoalDraft] = useState('');const [showAnnForm, setShowAnnForm] = useState(false);
+const [annTag, setAnnTag] = useState('連絡');
+const [annTitle, setAnnTitle] = useState('');
+const [annBody, setAnnBody] = useState('');
+const [isClassiPasteMode, setIsClassiPasteMode] = useState(false);const [showAssignForm, setShowAssignForm] = useState(false);
+const [assignSubject, setAssignSubject] = useState('機械工作');
+const [assignTitle, setAssignTitle] = useState('');
+const [assignDeadline, setAssignDeadline] = useState(getFutureDateStr(5));
+const [assignUrl, setAssignUrl] = useState('');
+const [assignUrlLabel, setAssignUrlLabel] = useState('資料・課題リンクを開く');const [showExamForm, setShowExamForm] = useState(false);
+const [examName, setExamName] = useState('');
+const [examDate, setExamDate] = useState(getFutureDateStr(30));
+const [examNote, setExamNote] = useState('');const [editingTimetable, setEditingTimetable] = useState(false);
+const [draftTimetable, setDraftTimetable] = useState(INITIAL_DATA.timetable);
+const [draftDayItems, setDraftDayItems$] = useState(INITIAL_DATA.dayItems);
+const [newChangeText, setNewChangeText] = useState('');const [selectedMonth, setSelectedMonth] = useState(() => new Date().getMonth() + 1);
+const [newEventDate, setNewEventDate] = useState('');
+const [newEventCategory, setNewEventCategory] = useState('学校行事');
+const [newEventTitle, setNewEventTitle] = useState('');
+const [newEventDesc, setNewEventDesc] = useState('');const [newCleanGroupName, setNewCleanGroupName] = useState('');
+const [newCleanArea, setNewCleanArea] = useState('');
+const [newDutyTaskLabel, setNewDutyTaskLabel] = useState('');const [absDate, setAbsDate] = useState(getTodayStr());
+const [absNum, setAbsNum] = useState('');
+const [absName, setAbsName] = useState('');
+const [absType, setAbsType] = useState('欠席');
+const [absReason, setAbsReason] = useState('');const [newUserNum, setNewUserNum] = useState('');
+const [newUserName, setNewUserName] = useState('');
+const [newUserEmail, setNewUserEmail] = useState('');
+const [newUserGrantDuration, setNewUserGrantDuration] = useState('none');const showToast = (message, type = 'success') => {
 setToast({ message, type, id: Date.now() });
 };useEffect(() => {
 if (!toast) return;
 const timer = setTimeout(() => setToast(null), 3500);
 return () => clearTimeout(timer);
-}, $$toast$$);// Firebase 認証監視＆ホワイトリスト判定（最大50人）
+}, [toast]);// Firebase 認証監視＆ホワイトリスト判定（最大50人）
 useEffect(() => {
 const unsubAuth = onAuthStateChanged(auth, async (user) => {
 setAuthError('');
@@ -218,7 +218,7 @@ const unsubDoc = onSnapshot(portalDocRef, async (snap) => {
 
 return () => unsubDoc();
 
-}, $$authUser, isAllowedUser$$);const syncToFirestore = async (nextData) => {
+}, [authUser, isAllowedUser]);const syncToFirestore = async (nextData) => {
 setPortalData(nextData);
 if (!authUser || !isAllowedUser) return;
 try {
@@ -240,11 +240,11 @@ await signOut(auth);
 try {
 localStorage.setItem('mech2_checked_assignments', JSON.stringify(checkedAssignments));
 } catch {}
-}, $$checkedAssignments$$);useEffect(() => {
+}, [checkedAssignments]);useEffect(() => {
 try {
 localStorage.setItem('mech2_checked_duty', JSON.stringify(checkedDutyTasks));
 } catch {}
-}, $$checkedDutyTasks$$);useEffect(() => {
+}, [checkedDutyTasks]);useEffect(() => {
 const interval = setInterval(() => {
 const now = Date.now();
 setNowTick(now);  setPortalData(prev => {
@@ -269,7 +269,7 @@ if (currentUserId === 'guest_student') {
 return { id: 'guest_student', num: '--', name: '一般生徒（閲覧プレビュー）', role: 'student', expiresAt: null };
 }
 return portalData.users.find(u => u.id === currentUserId) || portalData.users$$0$$;
-}, $$portalData.users, currentUserId$$);const isActualMainAdmin = authUser?.email?.toLowerCase() === MAIN_ADMIN_EMAIL.toLowerCase();
+}, [portalData.users, currentUserId]);const isActualMainAdmin = authUser?.email?.toLowerCase() === MAIN_ADMIN_EMAIL.toLowerCase();
 const isMainAdmin = currentUser?.role === 'main_admin' && isActualMainAdmin;
 const isSpecialAdminValid =
 currentUser?.role === 'special_admin' &&
@@ -279,8 +279,8 @@ const d = new Date();
 d.setDate(d.getDate() + 1);
 const dayIdx = d.getDay();
 const keyMap = { 1: 'mon', 2: 'tue', 3: 'wed', 4: 'thu', 5: 'fri' };
-const dayKey = keyMap$$dayIdx$$ || 'mon';
-const isWeekendRedirect = !keyMap$$dayIdx$$;return {
+const dayKey = keyMap[dayIdx] || 'mon';
+const isWeekendRedirect = !keyMap[dayIdx];return {
   dayKey,
   dayLabel: DAY_LABELS[dayKey],
   isWeekendRedirect,
@@ -288,7 +288,7 @@ const isWeekendRedirect = !keyMap$$dayIdx$$;return {
   items: portalData.dayItems[dayKey] || ''
 };
 
-}, $$portalData.timetable, portalData.dayItems$$);const performCleaningShuffle = (isAuto = false) => {
+}, [portalData.timetable, portalData.dayItems]);const performCleaningShuffle = (isAuto = false) => {
 if (portalData.cleaning.groups.length < 2) {
 if (!isAuto) {
 showToast('ランダム入れ替えを行うには2つ以上の班・掃除場所を登録してください', 'info');
@@ -377,7 +377,7 @@ urlLabel: assignUrlLabel.trim() || '資料を開く'
 };
 syncToFirestore({
 ...portalData,
-assignments: $$newItem, ...portalData.assignments$$
+assignments: [newItem, ...portalData.assignments]
 });
 setAssignTitle('');
 setAssignUrl('');
@@ -400,7 +400,7 @@ note: examNote.trim() || '受験票・筆記用具確認'
 };
 syncToFirestore({
 ...portalData,
-exams: $$...portalData.exams, newItem$$.sort((a, b) => a.date.localeCompare(b.date))
+exams: [...portalData.exams, newItem].sort((a, b) => a.date.localeCompare(b.date))
 });
 setExamName('');
 setExamNote('');
@@ -430,7 +430,7 @@ updatedAt: ${getTodayStr()} (${currentUser.name})
 };
 syncToFirestore({
 ...portalData,
-scheduleChanges: $$newItem, ...portalData.scheduleChanges$$
+scheduleChanges: [newItem, ...portalData.scheduleChanges]
 });
 setNewChangeText('');
 showToast('臨時時間割変更メモを追加しました！');
@@ -448,7 +448,7 @@ syncToFirestore({
 ...portalData,
 events: {
 ...portalData.events,
-$$selectedMonth$$: $$...(portalData.events\[selectedMonth$$ || ), newEv]
+[selectedMonth]: [...(portalData.events\[selectedMonth] || ), newEv]
 }
 });
 setNewEventDate('');
@@ -460,7 +460,7 @@ syncToFirestore({
 ...portalData,
 events: {
 ...portalData.events,
-$$selectedMonth$$: (portalData.events$$selectedMonth$$ || ).filter(ev => ev.id !== evId)
+[selectedMonth]: (portalData.events[selectedMonth] || ).filter(ev => ev.id !== evId)
 }
 });
 showToast('行事予定を削除しました', 'info');
@@ -476,7 +476,7 @@ syncToFirestore({
 ...portalData,
 cleaning: {
 ...portalData.cleaning,
-groups: $$...portalData.cleaning.groups, newGroup$$
+groups: [...portalData.cleaning.groups, newGroup]
 }
 });
 setNewCleanGroupName('');
@@ -502,7 +502,7 @@ syncToFirestore({
 ...portalData,
 dayDuty: {
 ...portalData.dayDuty,
-tasks: $$...portalData.dayDuty.tasks, newTask$$
+tasks: [...portalData.dayDuty.tasks, newTask]
 }
 });
 setNewDutyTaskLabel('');
@@ -533,7 +533,7 @@ resolved: false
 };
 syncToFirestore({
 ...portalData,
-absences: $$newAbs, ...portalData.absences$$
+absences: [newAbs, ...portalData.absences]
 });
 setAbsNum('');
 setAbsName('');
@@ -630,15 +630,15 @@ setCurrentUserId('u1');
 showToast('すべてのデータを初期状態（空）にリセットしました', 'info');
 };const theme = darkMode
 ? {
-bg: 'bg-$$#071120$$ text-slate-100',
-card: 'bg-$$#0d1b31$$ border border-cyan-500/30 shadow-lg shadow-cyan-950/30',
-subCard: 'bg-$$#122440$$ border border-cyan-500/20',
-header: 'bg-$$#091528$$/95 border-b border-cyan-500/30',
+bg: 'bg-[#071120] text-slate-100',
+card: 'bg-[#0d1b31] border border-cyan-500/30 shadow-lg shadow-cyan-950/30',
+subCard: 'bg-[#122440] border border-cyan-500/20',
+header: 'bg-[#091528]/95 border-b border-cyan-500/30',
 mutedText: 'text-slate-400',
 accentText: 'text-cyan-400',
 primaryBtn: 'bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold',
 secondaryBtn: 'bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-cyan-500/30',
-input: 'bg-$$#081222$$ border border-cyan-500/40 text-slate-100 focus:border-cyan-400 focus:outline-none',
+input: 'bg-[#081222] border border-cyan-500/40 text-slate-100 focus:border-cyan-400 focus:outline-none',
 blueprintBg: {
 backgroundImage:
 'linear-gradient(to right, rgba(6, 182, 212, 0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(6, 182, 212, 0.06) 1px, transparent 1px)',
