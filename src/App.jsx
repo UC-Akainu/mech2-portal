@@ -93,7 +93,7 @@ events: {
 cleaning: {
 nextSwitchDate: getFutureDateStr(7),
 intervalDays: 7,
-groups: 
+groups: [],
 },
 dayDuty: {
 currentNumber: 1,
