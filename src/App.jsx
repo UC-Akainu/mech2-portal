@@ -56,7 +56,7 @@ if (!expiresAt) return '無期限';
 const diff = expiresAt - Date.now();
 if (diff <= 0) return '期限切れ';
 const sec = Math.floor(diff / 1000);
-if (sec < 60) return 残り ${sec}秒;
+if (sec < 60) return `残り ${sec}秒`;
 const min = Math.floor(sec / 60);
 if (min < 60) return `残り ${min}分`;
 const hours = Math.floor(min / 60);
