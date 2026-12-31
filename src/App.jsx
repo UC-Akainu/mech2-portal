@@ -668,7 +668,11 @@ return (
   </div>
 );
 }if (!isAllowedUser) {
-return (アクセス権限がありませんログイン中のアカウント（{authUser.email}）はホワイトリストに登録されていません。クラス管理者にお問い合わせください。別のアカウントでログインし直す);
+return (
+    <div>
+      <p>アクセス権限がありません。ログイン中のアカウント（{authUser.email}）はホワイトリストに登録されていません。クラス管理者にお問い合わせください。別のアカウントでログインし直す</p>
+    </div>
+  );
 }return ()}  <div className={`${darkMode ? 'bg-[#040b16] border-b border-cyan-900' : 'bg-slate-900 text-white'} px-3 py-2 text-xs`}>
     <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div className="flex items-center gap-2">
